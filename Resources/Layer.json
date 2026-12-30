@@ -1,0 +1,316 @@
+{
+  "id": 1,
+  "name": "ThreadDial",
+  "description": "Six live T3 Code threads, scrolling, answers, voice and quick actions.",
+  "os": [
+    0
+  ],
+  "keyboardLayoutTypes": [
+    "universal"
+  ],
+  "devices": [
+    "codex_micro"
+  ],
+  "layer": {
+    "id": 0,
+    "name": "ThreadDial",
+    "color": "#9366FF",
+    "os": 0,
+    "lights": {
+      "backlight": {
+        "effect": 0
+      },
+      "underglow": {
+        "effect": 1,
+        "color": 6566379,
+        "brightness": 0.24,
+        "speed": 0.5,
+        "magic": 1
+      }
+    },
+    "layout": {
+      "base": [
+        [
+          {
+            "keycode": "SA_1"
+          },
+          {
+            "keycode": "SA_2"
+          }
+        ],
+        [
+          {
+            "keycode": "SA_3"
+          },
+          {
+            "keycode": "SA_4"
+          },
+          {
+            "keycode": "SA_5"
+          },
+          {
+            "keycode": "SA_6"
+          }
+        ],
+        [
+          {
+            "keycode": "SA_7"
+          },
+          {
+            "keycode": "SA_8"
+          },
+          {
+            "keycode": "SA_9"
+          },
+          {
+            "keycode": "SA_10"
+          }
+        ],
+        [
+          {
+            "keycode": "SA_11"
+          },
+          {
+            "keycode": "SA_12"
+          },
+          {
+            "keycode": "SA_13"
+          }
+        ]
+      ],
+      "encoders": [
+        [
+          {
+            "keycode": "SA_14"
+          },
+          {
+            "keycode": "SA_15"
+          },
+          {
+            "keycode": "SA_16"
+          }
+        ]
+      ],
+      "joystick": {
+        "type": "RADIAL",
+        "sectors": [
+          {
+            "k": "SA_19",
+            "a1": 0.625,
+            "a2": 0.875
+          },
+          {
+            "k": "SA_18",
+            "a1": 0.875,
+            "a2": 0.125
+          },
+          {
+            "k": "SA_20",
+            "a1": 0.125,
+            "a2": 0.375
+          },
+          {
+            "k": "SA_17",
+            "a1": 0.375,
+            "a2": 0.625
+          }
+        ]
+      }
+    }
+  },
+  "actions": [],
+  "multiactions": [],
+  "actionGroups": [],
+  "multiactionGroups": [],
+  "smartActions": [
+    {
+      "id": 1,
+      "name": "Thread 1",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.thread.1"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Thread 2",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.thread.2"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Thread 3",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.thread.3"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Thread 4",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.thread.4"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Thread 5",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.thread.5"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Thread 6",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.thread.6"
+      }
+    },
+    {
+      "id": 7,
+      "name": "No project",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.palette"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Send / Answer",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.attention"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Clear",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.back"
+      }
+    },
+    {
+      "id": 10,
+      "name": "Side chat",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.new"
+      }
+    },
+    {
+      "id": 11,
+      "name": "Mic L",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.focus"
+      }
+    },
+    {
+      "id": 12,
+      "name": "Mic R",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.dictate"
+      }
+    },
+    {
+      "id": 13,
+      "name": "Toggle Skydive",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.skydive"
+      }
+    },
+    {
+      "id": 14,
+      "name": "Scroll up",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.previous"
+      }
+    },
+    {
+      "id": 15,
+      "name": "Scroll down",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.next"
+      }
+    },
+    {
+      "id": 16,
+      "name": "Thread map",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.map"
+      }
+    },
+    {
+      "id": 17,
+      "name": "Previous six",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.page.previous"
+      }
+    },
+    {
+      "id": 18,
+      "name": "Next six",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.page.next"
+      }
+    },
+    {
+      "id": 19,
+      "name": "Choose model",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.model"
+      }
+    },
+    {
+      "id": 20,
+      "name": "Terminal",
+      "type": "API",
+      "payload": {
+        "id": "threaddial.terminal"
+      }
+    }
+  ],
+  "smartActionGroups": [
+    {
+      "id": 1,
+      "name": "ThreadDial",
+      "color": "#9366FF",
+      "actionIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  ]
+}
